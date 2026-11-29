@@ -13,14 +13,15 @@ data/cleaned/cleaned_cafe_sales.xlsx - cleaned data
 3. Wrong data types (text in Quantity, Price, Total, Date)
 4. Inconsistent values (coffee, COFFEE, In Store, IN-STORE, etc.)
 5. Mixed date formats
-6. Steps Done in Excel
-7. Trimmed spaces using TRIM and CLEAN
-8. Replaced placeholders with blanks using Find & Replace
-9. Standardized text using PROPER and Find & Replace
-10. Converted text to numbers using VALUE and Text to Columns
-11. Converted all dates to yyyy-mm-dd format
-12. Removed duplicates using Data > Remove Duplicates
-13. Recalculated Total_Spent = Quantity x Price_Per_Unit
+
+# Steps Done in Excel
+1. Trimmed spaces using TRIM and CLEAN
+2. Replaced placeholders with blanks using Find & Replace
+3. Standardized text using PROPER and Find & Replace
+4. Converted text to numbers using VALUE and Text to Columns
+5. Converted all dates to yyyy-mm-dd format
+6. Removed duplicates using Data > Remove Duplicates
+7. Recalculated Total_Spent = Quantity x Price_Per_Unit
 
 # Author
 Your Name - https://github.com/Shivanshu-112
